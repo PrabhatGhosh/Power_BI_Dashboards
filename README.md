@@ -1,49 +1,115 @@
-# Data Jobs Dashboard w/ Power BI
+# 📊 My Power BI Dashboard Portfolio
 
-![Dashboard Page 1](/images/Project1_page1.png)
+Welcome to my **Power BI Dashboard Portfolio**!
 
-## Introduction
+This repository contains the Power BI dashboards I have built while developing my skills in **data analysis, data visualization, Power Query, data modeling, DAX, and dashboard design**.
 
-This dashboard was created for **Job Seekers, Job Transitioners, and Job Swappers** to solve a common problem: information about the data job market is scattered and hard to grasp. Using a real-world dataset of 2024 data science job postings (including titles, salaries, and locations), this project provides a single, easy-to-use interface to explore market trends and compensation.
-
-### Dashboard File
-You can find the file for the dashboard here: [`Data_Jobs_Dashboard.pbix`](Data_Jobs_Dashboard.pbix).  
-
-## Skills Showcased
-
-This project was a journey through key Power BI features. Here's a look at what I mastered:
-
--   **⚙️ Data Transformation (ETL) with Power Query:** Cleaned, shaped, and prepared the raw data for analysis by handling blanks, changing data types, and creating new columns.
--   **🧮 Implicit Measures:** Formulated measures to derive key insights and KPIs like `Median Yearly Salary` and `Job Count`.
--   **📊 Core Charts:** Utilized **Column, Bar, Line,** and **Area Charts** to compare job counts and track trends over time.
--   **🗺️ Geospatial Analysis:** Leveraged **Map Charts** to visualize the global distribution of jobs.
--   **🔢 KPI Indicators & Tables:** Used **Cards** to display key metrics and **Tables** to provide granular, sortable data.
--   **🎨 Dashboard Design:** Designed an intuitive and visually appealing layout, exploring both common and uncommon chart types to best tell the data story.
--   **🖱️ Interactive Reporting:**
-    -   **Slicers:** To dynamically filter the report by Job Title.
-    -   **Buttons & Bookmarks:** To create a seamless navigation experience.
-    -   **Drill-Through:** To navigate from a high-level summary to a contextual, detailed view.
----
-
-## Dashboard Overview
-
-*This report is split into two distinct pages to provide both a high-level summary and a detailed analysis.*
-
-### Page 1: High-Level Market View
-
-![Dashboard Page 1](/images/Project1_page1.png) 
-
-This is your mission control for the data job market. It showcases key KPIs like total job count, median salaries, and top job titles to give you a quick understanding of what's happening in the job market at a glance.
-
-### Page 2: Job Title Drill Through
-
-![Dashboard Page 2](/images/Project1_page2.png) 
-
-This is the deep-dive page. From the main dashboard, you can drill through to this view to get specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms, and a global map of job locations.
+My goal with these projects is not just to create visually appealing dashboards, but to use data to answer practical business questions and turn raw data into **clear, interactive, and actionable insights**.
 
 ---
 
-## Conclusion
+## 🚀 Featured Dashboards
 
-This dashboard showcases how Power BI can transform raw job posting data into a powerful tool for career analysis. It allows users to slice, filter, and drill through data to make informed decisions about their career paths.
+### 📉 1. Data Jobs Dashboard — V1
 
+A comprehensive Power BI dashboard focused on exploring the data job market through interactive visualizations and filters.
+
+![Data Jobs Dashboard GIF](/images/Project1_page1.png)
+
+#### 🛠️ Skills & Techniques Used
+
+- 🎨 Dashboard layout and visual design
+- ⚙️ Power Query for data cleaning and transformation
+- 🔗 Basic data modeling and table relationships
+- 🧮 Measures and standard aggregations
+- 📊 Bar, line, area, and column charts
+- 🗺️ Map visualizations for geographical analysis
+- 🔢 KPI cards and detailed data tables
+- 🎚️ Interactive slicers and filters
+- 🔘 Buttons and bookmarks for navigation
+- ➡️ Drill-through functionality
+
+📁 **[View Project Details (README)](/Data_jobs_v1/README.md)**
+
+---
+
+### 📊 2. Data Jobs Dashboard — V2
+
+The second version of the Data Jobs Dashboard, with a stronger focus on **dashboard usability, data modeling, DAX, dynamic analysis, and performance**.
+
+![Data Jobs Dashboard v2.0](/images/Project2_Dashboard.png)
+
+#### 🛠️ Skills & Techniques Used
+
+- 🎨 Advanced dashboard design and single-page UX
+- ⚙️ Complex Power Query transformations
+- 🔗 Star-schema data modeling
+- 🧮 DAX measures using functions such as `CALCULATE`
+- 📊 Dynamic visualizations using parameters and slicers
+- ⚙️ Field parameters and numeric parameters
+- 🗺️ Enhanced geographical analysis
+- 🔢 Advanced KPI and card visualizations
+- 🎚️ Optimized slicers and cross-filtering
+- ✨ Dashboard performance considerations
+
+📁 **[View Project Details (README)](/Data_jobs_v2/README.md)**
+
+---
+
+## 📈 What I'm Learning Through These Projects
+
+Building these dashboards has helped me gradually improve my understanding of:
+
+- **Power BI & Data Visualization**
+- **Power Query (ETL)**
+- **Data Cleaning & Transformation**
+- **Data Modeling**
+- **DAX**
+- **Interactive Dashboard Design**
+- **Business Intelligence**
+- **Data Storytelling**
+- **Performance Optimization**
+
+Each project represents a step forward in my learning journey, from creating basic reports to building more interactive and structured BI solutions.
+
+---
+
+## 🎯 My Approach
+
+For every dashboard, I try to follow a simple approach:
+
+**Raw Data → Clean & Transform → Model → Analyze → Visualize → Generate Insights**
+
+I focus on making dashboards that are easy to understand and allow users to explore the data themselves rather than simply displaying charts.
+
+---
+
+## 📂 Repository Structure
+
+```text
+Power-BI-Dashboard-Portfolio/
+│
+├── Data_Jobs_v1/
+│   └── README.md
+│
+├── Data_Jobs_v2/
+│   └── README.md
+│
+└── README.md
+```
+
+Each project has its own `README.md` containing additional information about the dataset, project objectives, development process, Power BI techniques, and dashboard features.
+
+---
+
+## 🔮 What's Next?
+
+This portfolio will continue to grow as I work on more **Power BI and data analytics projects**.
+
+I'm currently focusing on improving my skills in:
+
+**Power BI • DAX • Power Query • SQL • Python • Data Analytics • Data Visualization**
+
+More projects and dashboards will be added as I continue learning and building.
+
+---
